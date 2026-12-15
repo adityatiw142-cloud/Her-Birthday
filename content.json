@@ -1,0 +1,102 @@
+{
+  "name": "Princess",
+  "from": "Your Person",
+  "intro": "I made a little game just for you. Ten stages, ten memories, and one very special surprise at the end. Ready, birthday girl?",
+  "fin": "You make every ordinary day feel like a celebration. Thank you for being my favourite person. I love you endlessly. 💖",
+  "songs": {
+    "intro": "",
+    "end": ""
+  },
+  "stages": [
+    {
+      "t": "Where it all began 💫",
+      "img": "",
+      "song": "",
+      "note": "",
+      "q": "",
+      "a": "",
+      "h": ""
+    },
+    {
+      "t": "That smile of yours 😊",
+      "img": "",
+      "song": "",
+      "note": "",
+      "q": "",
+      "a": "",
+      "h": ""
+    },
+    {
+      "t": "Our favourite food 🍕",
+      "img": "",
+      "song": "",
+      "note": "",
+      "q": "",
+      "a": "",
+      "h": ""
+    },
+    {
+      "t": "A trip to remember 🌸",
+      "img": "",
+      "song": "",
+      "note": "",
+      "q": "",
+      "a": "",
+      "h": ""
+    },
+    {
+      "t": "Inside joke time 😂",
+      "img": "",
+      "song": "",
+      "note": "",
+      "q": "",
+      "a": "",
+      "h": ""
+    },
+    {
+      "t": "Your favourite thing 🎀",
+      "img": "",
+      "song": "",
+      "note": "",
+      "q": "",
+      "a": "",
+      "h": ""
+    },
+    {
+      "t": "A little dare 💌",
+      "img": "",
+      "song": "",
+      "note": "",
+      "q": "",
+      "a": "",
+      "h": ""
+    },
+    {
+      "t": "Our song 🎶",
+      "img": "",
+      "song": "",
+      "note": "",
+      "q": "",
+      "a": "",
+      "h": ""
+    },
+    {
+      "t": "The dreamy future ✨",
+      "img": "",
+      "song": "",
+      "note": "",
+      "q": "",
+      "a": "",
+      "h": ""
+    },
+    {
+      "t": "The final surprise 🎂",
+      "img": "",
+      "song": "",
+      "note": "",
+      "q": "",
+      "a": "",
+      "h": ""
+    }
+  ]
+}

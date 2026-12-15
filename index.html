@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Happy Birthday 🎀</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎀</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg1:#ffe6f0;--bg2:#ffc9e0;--card:#fffafc;--ink:#5a1f3d;--soft:#a3507a;--pink:#ff5fa2;--pink2:#ff9cc8;--line:#ffc2dc;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg1:#2b1021;--bg2:#3d1630;--card:#3a1a2e;--ink:#ffe3f0;--soft:#f3a9cb;--pink:#ff6fae;--pink2:#c2457f;--line:#6b2a4b;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:linear-gradient(160deg,var(--bg1),var(--bg2));background-attachment:fixed;color:var(--ink);font-family:Quicksand,"Trebuchet MS",sans-serif;font-weight:500;line-height:1.55;overflow-x:hidden}
+h1,h2,h3{font-family:Pacifico,"Brush Script MT",cursive;font-weight:400;margin:.2em 0;line-height:1.25}
+#app{max-width:520px;margin:0 auto;padding:max(18px,env(safe-area-inset-top)) 16px 60px;position:relative;z-index:2}
+.card{background:var(--card);border:2px solid var(--line);border-radius:26px;padding:18px;margin:14px 0;box-shadow:0 8px 0 var(--line)}
+.center{text-align:center}
+.hero h1{font-size:clamp(2.3rem,11vw,3.4rem);color:var(--pink);text-shadow:3px 3px 0 var(--line)}
+.hero h2{font-size:1.9rem}
+.btn{font:inherit;font-weight:700;border:0;border-radius:999px;padding:13px 26px;background:var(--pink);color:#fff;cursor:pointer;box-shadow:0 5px 0 #d6307f}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #d6307f}
+.btn.alt{background:var(--card);color:var(--pink);border:2px solid var(--pink);box-shadow:0 4px 0 var(--line)}
+.btn:focus-visible,input:focus-visible,.node:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+input[type=text]{width:100%;font:inherit;padding:11px 14px;border:2px solid var(--line);border-radius:16px;background:var(--bg1);color:var(--ink);margin:4px 0 10px}
+.map{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:18px 0}
+.node{aspect-ratio:1;border-radius:50%;border:3px solid var(--pink2);background:var(--card);color:var(--soft);font:700 1.2rem Quicksand,sans-serif;display:grid;place-items:center;cursor:pointer}
+.node.done{background:var(--pink);color:#fff;border-color:var(--pink)}
+.node.now{border-color:var(--pink);color:var(--pink);animation:pulse 1.4s infinite}
+.node:disabled{opacity:.5;cursor:not-allowed}
+.polaroid{background:#fff;padding:12px 12px 36px;border-radius:6px;box-shadow:0 6px 18px rgba(214,48,127,.25);transform:rotate(-2deg);margin:22px auto 18px;max-width:340px;position:relative}
+.polaroid::before{content:"🎀";position:absolute;top:-18px;left:50%;transform:translateX(-50%);font-size:2rem}
+.polaroid img,.ph{width:100%;aspect-ratio:1;object-fit:cover;display:block;border-radius:3px}
+.ph{background:repeating-linear-gradient(45deg,#ffe1ee,#ffe1ee 12px,#fff0f6 12px,#fff0f6 24px);display:grid;place-items:center;font-size:3rem}
+.note{background:#fff3b8;color:#5a3a12;border-radius:6px;padding:16px;transform:rotate(1deg);box-shadow:0 5px 12px rgba(0,0,0,.12);white-space:pre-wrap;text-align:left;margin-bottom:12px;animation:pop .5s}
+.q{font-size:1.15rem;font-weight:700}
+.msg{min-height:1.5em;color:var(--pink);font-weight:700}
+.shake{animation:shake .4s}
+.top{display:flex;justify-content:space-between;align-items:center;color:var(--soft);font-weight:700}
+.bar{height:10px;border-radius:9px;background:var(--line);overflow:hidden;margin:6px 0 12px}.bar i{display:block;height:100%;background:var(--pink)}
+#mute{position:fixed;right:14px;top:calc(12px + env(safe-area-inset-top,0px));z-index:5;padding:8px 14px}
+.fl{position:fixed;top:-40px;z-index:1;pointer-events:none;animation:fall linear forwards}
+.bg{position:fixed;bottom:-40px;z-index:1;pointer-events:none;opacity:.35;animation:rise linear infinite}
+.big{font-size:5.5rem;display:block;animation:bob 1.6s ease-in-out infinite}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+@keyframes rise{to{transform:translateY(-115vh) rotate(40deg)}}
+@keyframes pulse{50%{transform:scale(1.12);box-shadow:0 0 0 8px rgba(255,95,162,.25)}}
+@keyframes shake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+@keyframes pop{from{transform:scale(.8) rotate(1deg);opacity:0}}
+@keyframes bob{50%{transform:translateY(-12px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div id="app"><div class="card center">Loading your surprise… 💖</div></div>
+<button class="btn alt" id="mute" hidden onclick="tm()" aria-label="Toggle music">🔊</button>
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let D,P=0,V="cover",S=0,wrong=0,solved=false,muted=false,PV=false,BL={},cur="",ft;
+const aud=new Audio();aud.loop=true;aud.volume=0;
+const url=p=>!p?"":BL[p]||p;
+function fade(to,cb){clearInterval(ft);ft=setInterval(()=>{const d=to-aud.volume;if(Math.abs(d)<.07){aud.volume=to;clearInterval(ft);cb&&cb()}else aud.volume=Math.max(0,Math.min(1,aud.volume+Math.sign(d)*.07))},60)}
+function play(p){if(!p||p===cur)return;cur=p;fade(0,()=>{aud.src=url(p);aud.play().catch(()=>{});fade(.85)})}
+function tm(){muted=!muted;aud.muted=muted;try{localStorage.setItem("bm",muted?"1":"0")}catch(e){}$("#mute").textContent=muted?"🔇":"🔊"}
+const idb=()=>new Promise(r=>{try{const q=indexedDB.open("bdayadmin",1);q.onupgradeneeded=()=>{q.result.createObjectStore("kv");q.result.createObjectStore("blobs")};q.onsuccess=()=>r(q.result);q.onerror=()=>r(null)}catch(e){r(null)}});
+const get=(db,s,k)=>new Promise(r=>{try{const g=db.transaction(s).objectStore(s).get(k);g.onsuccess=()=>r(g.result);g.onerror=()=>r()}catch(e){r()}});
+const keys=db=>new Promise(r=>{try{const g=db.transaction("blobs").objectStore("blobs").getAllKeys();g.onsuccess=()=>r(g.result);g.onerror=()=>r([])}catch(e){r([])}});
+function burst(n=26){const em=["💖","🌸","✨","🎀","💗","🎉"];for(let i=0;i<n;i++){const e=document.createElement("span");e.className="fl";e.textContent=em[i%6];e.style.left=Math.random()*100+"vw";e.style.fontSize=14+Math.random()*20+"px";e.style.animationDuration=2+Math.random()*2.5+"s";e.style.animationDelay=Math.random()*.6+"s";document.body.appendChild(e);setTimeout(()=>e.remove(),5500)}}
+function bgHearts(){for(let i=0;i<12;i++){const e=document.createElement("span");e.className="bg";e.textContent=["💗","🌸","🎀","✨"][i%4];e.style.left=Math.random()*100+"vw";e.style.fontSize=16+Math.random()*18+"px";e.style.animationDuration=10+Math.random()*10+"s";e.style.animationDelay=-Math.random()*14+"s";document.body.appendChild(e)}}
+function draw(){$("#app").innerHTML=V==="cover"?vCover():V==="home"?vHome():V==="map"?vMap():V==="stage"?vStage():vEnd();$("#mute").hidden=V==="cover";$("#mute").textContent=muted?"🔇":"🔊";window.scrollTo(0,0);const i=$("#ans");if(i)i.addEventListener("keydown",e=>{if(e.key==="Enter")chk()})}
+const vCover=()=>`<div class="hero center" style="padding-top:16vh"><span class="big">🎁</span><h2>A little something for you…</h2><p style="color:var(--soft)">🎧 Turn your volume up</p><button class="btn" onclick="openGift()">Tap to open 💌</button></div>`;
+const vHome=()=>`<div class="hero center"><div style="font-size:3rem">🎀</div><h1>Happy Birthday</h1><h2>${esc(D.name)} 💖</h2></div>${PV?'<p class="center" style="color:var(--pink)">Preview mode (your dashboard draft)</p>':""}<div class="card center"><p>${esc(D.intro)}</p><button class="btn" onclick="go('map')">${P>0?"Continue the adventure":"Start the adventure"}</button></div>`;
+function vMap(){const n=D.stages.length;let h=`<div class="center hero"><h2>Our memory lane</h2></div><div class="card"><div class="top"><span>${P} of ${n} cleared</span><span>💗</span></div><div class="bar"><i style="width:${P/n*100}%"></i></div><div class="map">`;
+D.stages.forEach((s,i)=>{const c=i<P?"done":i===P?"now":"";h+=`<button class="node ${c}" ${i>P&&!PV?"disabled":""} onclick="open_(${i})" aria-label="Stage ${i+1}">${i<P?"💖":i===P||PV?i+1:"🔒"}</button>`});
+return h+`</div><p class="center" style="color:var(--soft)">Tap the glowing heart to play the next stage.</p></div>`+(P>=n||PV?`<div class="center"><button class="btn" onclick="go('end')">Open your surprise 🎁</button></div>`:"")}
+function vStage(){const s=D.stages[S],done=solved||S<P,last=S===D.stages.length-1;
+return `<div class="top"><button class="btn alt" style="padding:8px 16px" onclick="go('map')">← Map</button><span>Stage ${S+1} / ${D.stages.length}</span></div><div class="bar"><i style="width:${(S+(done?1:0))/D.stages.length*100}%"></i></div>
+<div class="card center"><h3 style="color:var(--pink);font-size:1.6rem">${esc(s.t)}</h3><div class="polaroid">${s.img?`<img src="${esc(url(s.img))}" alt="Our memory">`:`<div class="ph">📸</div>`}</div>
+${done?`${s.note?`<div class="note">${esc(s.note)}</div>`:""}<p class="msg">${solved?"Yay, you got it! 🎉":"You already cleared this one 💖"}</p><button class="btn" onclick="next()">${last?"Open your surprise 🎁":"Next stage"}</button>`
+:`<p class="q">${esc(s.q||"This one’s free. It’s just for you 💖")}</p>${s.a.trim()?`<input type="text" id="ans" placeholder="Type your answer…" autocomplete="off"><div class="msg" id="msg"></div><button class="btn" onclick="chk()">Check my answer</button>`:`<button class="btn" onclick="win()">Continue</button>`}`}</div>`}
+const vEnd=()=>`<div class="center hero"><span class="big">🎂</span><h1>Happy Birthday</h1><h2>${esc(D.name)}!</h2></div><div class="card"><div class="note" style="transform:rotate(-1deg)">${esc(D.fin)}\n\n— ${esc(D.from)} 💌</div></div><div class="center"><button class="btn" onclick="burst(40)">More confetti 🎉</button> <button class="btn alt" onclick="go('map')">Memory lane</button></div>`;
+function openGift(){V="home";aud.muted=muted;play(D.songs.intro);burst(18);draw()}
+function go(v){V=v;if(v==="end"){play(D.songs.end);burst(40)}draw()}
+function open_(i){S=i;solved=false;wrong=0;V="stage";play(D.stages[i].song);draw()}
+function chk(){const s=D.stages[S],n=x=>String(x).toLowerCase().replace(/[^a-z0-9\u0900-\u097f ]/g,"").replace(/\s+/g," ").trim(),v=n($("#ans").value),m=$("#msg");if(!v){m.textContent="Type something first, cutie 🌸";return}
+const ok=s.a.split("|").map(n).filter(Boolean).some(a=>v===a||(a.length>2&&v.includes(a)));if(ok)return win();wrong++;const c=$(".card.center");c.classList.remove("shake");void c.offsetWidth;c.classList.add("shake");m.textContent=wrong>=2&&s.h?"Hint: "+s.h+" 💡":"Hmm, not quite. Try again! 🥺"}
+function win(){solved=true;if(P<=S){P=S+1;try{localStorage.setItem(PV?"bpp":"bp",P)}catch(e){}}burst();draw()}
+function next(){S<D.stages.length-1?open_(S+1):go("end")}
+(async()=>{PV=/[?&]preview=1/.test(location.search);
+try{if(PV){const db=await idb();D=db&&await get(db,"kv","draft");if(D)for(const k of await keys(db))BL[k]=URL.createObjectURL(await get(db,"blobs",k))}
+if(!D)D=await (await fetch("content.json",{cache:"no-store"})).json()}catch(e){$("#app").innerHTML='<div class="card center">Couldn’t load the surprise. Please refresh 💖</div>';return}
+try{P=+localStorage.getItem(PV?"bpp":"bp")||0;muted=localStorage.getItem("bm")==="1"}catch(e){}
+bgHearts();draw()})();
+</script>
+</body>
+</html>
