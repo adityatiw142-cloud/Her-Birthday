@@ -1,102 +1,102 @@
 {
   "name": "Princess",
-  "from": "Your Person",
-  "intro": "I made a little game just for you. Ten stages, ten memories, and one very special surprise at the end. Ready, birthday girl?",
-  "fin": "You make every ordinary day feel like a celebration. Thank you for being my favourite person. I love you endlessly. 💖",
+  "from": "Kirtuu ka Adii",
+  "intro": "I made this lil suprise for you my pyaru babuudiii. Ik I am not there rn but I'll make sure your day become special. Ready for this ride my birthday princess?",
+  "fin": "You are worthy of all this baccha. I belong to you and only you. With each passing day my love for you is increasing. Haa thodu saa buddhu hoon mai but hoon toh aapkka mendak hii 😋😋ahaa kyaa smile aayi hai aapke face par. Pata hai despite of this distance I never felt distant from you, at any condition chahe meko har baar LDR hii kyu naa krna pada I'll always choose you💖. I promised you kii you'll never regret saying yes to me and I also promised bhaiya once kii kabhi bhii aap shikayat yaa rota hua unhe call nhii krogi and I swear I'll keep both of my promises🫂. You once told be kii birthday is not that special for you har baar birthday par koi prob ho hii jaati hai and I promised you kii abse you'll feel most special on this day although I am not there to keep up my promise but yeh chhota si koshish hai apne promise ko pura krne kii🌻🌻. Thankyouuuu for being my girl and please stay MY GIRL, I LOVEEEEE YOUUUU MYYYYY PYARUUUU BACHHUUUUUUUUUUU😙😙😙😙😙💖💖💖💖💖🌻🌻🌻🌻🌻",
   "songs": {
-    "intro": "",
-    "end": ""
+    "intro": "media/intro-mxnl45l5.mp3",
+    "end": "media/end-mxnl7ehg.mp3"
   },
   "stages": [
     {
       "t": "Where it all began 💫",
-      "img": "",
-      "song": "",
-      "note": "",
-      "q": "",
-      "a": "",
-      "h": ""
+      "img": "media/s0-img-mxne9c3g.jpg",
+      "song": "media/s0-song-mxne9he0.mp3",
+      "note": "When I saw you for the first time I was genuinely amazed, I was like damnnn this girl looks like a disney princess straight out of the fairy tale, I mean just look at you my beautiful princess💖🫣",
+      "q": "Tell me why this Photo is so special for me?",
+      "a": "It was the first time I saw you🥹",
+      "h": "Stage 1 kaa naam dekho babuu"
     },
     {
       "t": "That smile of yours 😊",
-      "img": "",
-      "song": "",
+      "img": "media/s1-img-mxned7h5.jpg",
+      "song": "media/s1-song-mxnewkc1.mp3",
+      "note": "Aapko pata hai starting se I wanted to call you somethinh that only I can call you. Apne bataya thaa apko kittu bulate thaa and instantly mers dil mai aaya Kirtuu, MERI KIRTUU😙😙💖💖",
+      "q": "Chalo batao baccha what was the first nickname I gave to you?😋",
+      "a": "Kirtuu",
+      "h": "Kirtuu"
+    },
+    {
+      "t": "Damnn that day babuuu that dayyy🥹🥹",
+      "img": "media/s2-img-mxnf7484.jpg",
+      "song": "media/s2-song-mxnf7uf6.mp3",
+      "note": "The moment I saw you my world stopped right there🥹I was like brooo this is the moment I was living for, you looked soo...sooooo....sooooooo beautiful my pyaruu babuuu😙😙😙💖💖💖",
+      "q": "Batao kab kii photo hai yeh?",
+      "a": "hamari first meet kii",
+      "h": "hamari first meet kii hai babuudiii"
+    },
+    {
+      "t": "Bucket List stuff fr😋😋",
+      "img": "media/s3-img-mxnfghqy.jpg",
+      "song": "media/s3-song-mxnjsva9.mp3",
+      "note": "Ik maine jyada kuch bola nhii thaa but ydk how much I loved it, I mean just look at you so beautiful and fir yeh photoshoot😋...majaaaa hii aagyaaa thaaaaa😋😋",
+      "q": "Batao kya event thaa yeh? Haa..haa ik dekhna se pata chal gya dandiya night haso mat😤😤",
+      "a": "dandiya night",
+      "h": "dandiya night hai babyy girl"
+    },
+    {
+      "t": "Kitnii cutee lag rhiii ho aap yaawrrr bacchuu🤧🤧",
+      "img": "media/s4-img-mxni7344.jpg",
+      "song": "media/s4-song-mxnk1yx9.mp3",
+      "note": "Pata hai that day was veryy special for me coz yeh hamari phli diwali thii😙😙. Bahot sariii diwaliya bachi hai heheheh...,the moment I saw you in this attire I was mesmerized fr🥹🥹I mean look at youuuuuu bacchuuu how prettyyy you are💖💖. Also aapki mummy se baat krna bhii meko kaafi acchaa laga👉👈😋. Bhaiya se bhii baat krke acchaaa laga😋",
+      "q": "Batao yeh photo kabki hai?😋😋",
+      "a": "Diwali ",
+      "h": "Diwali"
+    },
+    {
+      "t": "One of my favorite thing is to watch you when you fall asleep on Video Call🎀",
+      "img": "media/s5-img-mxnja6wt.jpg",
+      "song": "media/s5-song-mxnkd8ql.mp3",
       "note": "",
+      "q": "koi question nhii hai isme bas ek rqst hai acchiii baate aur deep baate krte waqt plijj don't fall asleep😭(btw answer hai \"I love you\")",
+      "a": "I love you",
+      "h": ""
+    },
+    {
+      "t": "The most beautiful girl in the universe💕",
+      "img": "media/s6-img-mxnkjsgh.jpg",
+      "song": "media/s6-song-mxnko6eb.mp3",
+      "note": "Aap jab is dress mai ready hokar meko apni photos bheji my heart stopped for a moment, it was first time I saw you in any short dress and have to say it suits you😜",
+      "q": "Oye meri pyari babuuu koi question nhii hai but I just want you to know that you are asnwer of all my prayers🥹🥹😙😙(answer is woh kiss wala emoji😉)",
+      "a": "💋",
+      "h": ""
+    },
+    {
+      "t": "Our Moment😋",
+      "img": "media/s7-img-mxnixeog.jpg",
+      "song": "media/s7-song-mxnl2xf4.mp3",
+      "note": "Honestly speeking I wasn't expecting you to come but you did bacchaa you legit did for us,for me🥹🥹. I enjoyed everyyy moment with you babudiii legit like each and everyyy moment of it💖💖.",
+      "q": "Yeh konsi City kaa hai?",
+      "a": "Kanpur",
+      "h": ""
+    },
+    {
+      "t": "Stay like this bacchaa✨",
+      "img": "media/s8-img-mxnjfnbc.jpg",
+      "song": "media/s8-song-mxnkqjdj.mp3",
+      "note": "You are magical kirtuu just stay like this, keep loving me,keep scolding me,keep this inner self alive in you🥹. Aapko pata I lovee when you act childish or when you are playfull even if I hurt once this childish energy of yours I'll never be able to forgive my self, so just be you with me babuudiii😙😙❤️❤️❤️",
       "q": "",
       "a": "",
       "h": ""
     },
     {
-      "t": "Our favourite food 🍕",
-      "img": "",
-      "song": "",
-      "note": "",
-      "q": "",
-      "a": "",
-      "h": ""
-    },
-    {
-      "t": "A trip to remember 🌸",
-      "img": "",
-      "song": "",
-      "note": "",
-      "q": "",
-      "a": "",
-      "h": ""
-    },
-    {
-      "t": "Inside joke time 😂",
-      "img": "",
-      "song": "",
-      "note": "",
-      "q": "",
-      "a": "",
-      "h": ""
-    },
-    {
-      "t": "Your favourite thing 🎀",
-      "img": "",
-      "song": "",
-      "note": "",
-      "q": "",
-      "a": "",
-      "h": ""
-    },
-    {
-      "t": "A little dare 💌",
-      "img": "",
-      "song": "",
-      "note": "",
-      "q": "",
-      "a": "",
-      "h": ""
-    },
-    {
-      "t": "Our song 🎶",
-      "img": "",
-      "song": "",
-      "note": "",
-      "q": "",
-      "a": "",
-      "h": ""
-    },
-    {
-      "t": "The dreamy future ✨",
-      "img": "",
-      "song": "",
-      "note": "",
-      "q": "",
-      "a": "",
-      "h": ""
-    },
-    {
-      "t": "The final surprise 🎂",
-      "img": "",
-      "song": "",
-      "note": "",
-      "q": "",
-      "a": "",
-      "h": ""
+      "t": "The final confession❤️",
+      "img": "media/s9-img-mxnjmlhc.jpg",
+      "song": "media/s9-song-mxnkzuy4.mp3",
+      "note": "You Know what I guess I have fallen for you and I lovee you❤️.You are legit the most beautiful soul I have ever met and I am super proud of you kii even after so much things that happened in your life you are still full of energy,thankyouuuu for being MY GIRLLL🥹🥹🥹😙😙😙",
+      "q": "Will you be my GF until we marry? ",
+      "a": "yes baby",
+      "h": "yes baby"
     }
   ]
 }
